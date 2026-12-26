@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sunny Pop</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_coins">Coins</string>
+    <string name="cd_lives">Lives</string>
+    <string name="cd_sound">Toggle sound effects</string>
+    <string name="cd_music">Toggle music</string>
+    <string name="cd_swap_bubble">Swap current and next bubble</string>
+    <string name="cd_mascot">Friendly farm chicken and chick mascot</string>
+    <string name="privacy_policy_body">Sunny Pop stores all gameplay progress, unlocked levels, coins, power-ups, and preferences locally on your device. No personal information is collected, transmitted, or sold. No external account or paid service is required. You can clear all saved data anytime using Reset Progress in Settings.</string>
+</resources>

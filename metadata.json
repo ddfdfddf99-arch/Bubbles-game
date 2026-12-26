@@ -1,0 +1,6 @@
+{
+  "name": "Sunny Pop",
+  "description": "Colorful 1,000,000-level countryside bubble shooter game with glossy bubbles, animated farm characters, pak-pak chicken cluck and crash sound effects, power-ups, and daily rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
